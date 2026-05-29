@@ -1,0 +1,7 @@
+interface:
+  display_name: "Better Question"
+  short_description: "Upgrade vague situations into high-leverage questions"
+  default_prompt: "Use $better-question to turn this situation into sharper, higher-leverage questions."
+
+policy:
+  allow_implicit_invocation: true
